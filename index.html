@@ -68,14 +68,14 @@
 <!-- ============================================================== English -->
 <article id="en" lang="en" aria-labelledby="en-title">
 <h1 id="en-title">Privacy Policy for TV Remote: Touchpad &amp; Keyboard</h1>
-<p class="meta">Effective date: 6 November 2026</p>
+<p class="meta">Effective date: 7 December 2026</p>
 
 <section class="summary" aria-labelledby="en-short">
 <h2 id="en-short">The short version</h2>
 <ul>
   <li>The app does not collect, sell or share personal data. I, the developer, receive nothing from it.</li>
   <li>No ads, no account, no analytics, no crash reporting, no servers.</li>
-  <li>The app talks only to the TV you connect it to, directly, over an encrypted connection.</li>
+  <li>The app talks only to the TV you connect it to, directly, over an encrypted connection: TLS over Wi-Fi, and an encrypted Bluetooth link if you use the optional Bluetooth mouse.</li>
   <li>What the app keeps (your TVs, settings, recent texts) stays on your phone, unless you copy it to a new phone yourself with a phone-to-phone transfer.</li>
 </ul>
 </section>
@@ -89,11 +89,12 @@
 <h3>Stored on your phone</h3>
 <p>The app keeps this in its private storage on your phone, which other apps cannot read:</p>
 <ul>
-  <li><strong>Your TVs:</strong> each TV’s name, network (IP) address and ports, and which TV you selected last.</li>
+  <li><strong>Your TVs:</strong> each TV’s name, network (IP) address and ports, which TV you selected last, and for each TV what its channel buttons send (channels, arrows or previous/next).</li>
   <li><strong>What the app learns about each TV:</strong> its maker and model, the version of its remote service, its MAC address and a fingerprint of its security certificate (to recognise the same TV if its address changes, and to make sure the app connects only to that TV), how its text fields accept typing, and whether it can open apps directly.</li>
   <li><strong>The apps list for each TV:</strong> apps you opened on the TV or added yourself, with any names you gave them and which ones you pinned.</li>
   <li><strong>The app’s own certificate and key,</strong> created on your phone the first time you pair. Your TV uses it to recognise your phone.</li>
-  <li><strong>Your settings:</strong> language, vibration, touchpad speed, volume buttons, live typing, opening the keyboard automatically, keeping the screen on, and whether to save history.</li>
+  <li><strong>Your settings:</strong> language, vibration, touchpad speed, volume buttons, live typing, opening the keyboard automatically, keeping the screen on, whether to save history, the lighting (on or off, colour, brightness and effect), and the mouse settings (whether the Mouse tab is shown, pointer speed and scrolling direction).</li>
+  <li><strong>Bluetooth mouse (optional):</strong> the Bluetooth name and address of the TV you paired with the Mouse tab, and a short log of that Bluetooth connection (times and connection events; other nearby devices appear in it only without names and with shortened addresses). The log stays on your phone and leaves it only if you copy it yourself, for example to send it to me with a problem report.</li>
   <li><strong>Recent texts and links you sent</strong> (up to 30), saved only while “Save history” is on (it is on at first). Copied text that your phone marks as sensitive, such as a password from a password manager, is never saved.</li>
 </ul>
 <p>The app opts out of Android’s cloud backup, so this data is not uploaded to the backup of your Google account. On some phones, the phone-to-phone transfer offered when you set up a new phone can still copy this data to the new phone; it goes to your new phone, not to me.</p>
@@ -102,12 +103,13 @@
 <p>While you use the app, it sends to the TV you connected:</p>
 <ul>
   <li>the buttons you press and your touchpad gestures;</li>
-  <li>text you type or paste on the Keyboard tab (with live typing, as you type it), and links or text you send with “Send to TV”;</li>
+  <li>with the Bluetooth mouse: pointer movements, clicks, scrolling and the keys of the Mouse tab, over Bluetooth;</li>
+  <li>text you type or paste on the Keyboard tab (with live typing, as you type it), text you dictate with voice search, and links or text you send with “Send to TV” from the share menu or the text-selection menu;</li>
   <li>requests to open an app on the TV;</li>
   <li>your phone’s maker and model name (for example “Google Pixel 8”), which the TV may show as the name of the remote, and the app’s certificate.</li>
 </ul>
 <p>The TV sends back its model, whether it is on, its volume, which app is open (on some TVs) and the text in the field you are typing into, so that the app can show them to you. The app uses this only on your phone.</p>
-<p>This traffic is encrypted with TLS and goes directly to the TV you choose: one the app found on your local network, or one you added by typing its address, which is normally an address on your home network. Apart from that TV and the search for TVs described below, the app connects to no other device or server.</p>
+<p>Over Wi-Fi this traffic is encrypted with TLS and goes directly to the TV you choose: one the app found on your local network, or one you added by typing its address, which is normally an address on your home network. The Bluetooth mouse sends only to the TV you paired in the Mouse tab, over a Bluetooth link encrypted by that pairing; the TV sees your phone’s Bluetooth name and address, as it does for any Bluetooth device. Apart from that TV and the searches for TVs described below, the app connects to no other device or server.</p>
 
 <h3>What happens on the TV</h3>
 <p>Your TV is your own device with its own software. When you open a link or an app on it, the TV and its apps (for example YouTube or a web browser) go online and handle data under their own privacy policies. This app has no control over that.</p>
@@ -115,6 +117,9 @@
 <h3>Other things the app looks at</h3>
 <ul>
   <li><strong>Clipboard:</strong> read only when you tap “Paste”.</li>
+  <li><strong>Voice input:</strong> when you tap the microphone button, the app opens your phone’s speech recognition (for example Google’s). That app listens and turns your speech into text under its own privacy policy. This app does not access the microphone and receives only the recognized text, which it uses like text you type: it goes only to your TV.</li>
+  <li><strong>Nearby Bluetooth devices:</strong> only after you tap “Connect over Bluetooth” on the Mouse tab and allow “Nearby devices”, the app searches for Bluetooth devices nearby so you can pick your TV. The names and addresses it finds are shown on screen only to let you choose; only the TV you pick is saved. The app marks this search as not used for location and never derives your location from it. On Android 9–11, Android’s own device picker does the search; it needs the phone’s Location switch to be on, but the app gets no location. While the mouse is active, Android disconnects Bluetooth keyboards and gamepads connected to your phone; they work again when you disconnect the mouse or leave the app.</li>
+  <li><strong>Selected text:</strong> when you select text in another app and choose “Send to TV”, that app hands the selected text to this app. It is used only as described for “Send to TV” above.</li>
   <li><strong>Apps on this phone, for icons:</strong> to show familiar icons in the apps panel, the app checks whether this phone has the phone version of a TV app from its built-in list (for example YouTube or Netflix) and, if it does, shows that app’s icon. The app looks only for the apps on that list (and from Android 11, Android itself hides every other app from it). The check stays on the phone: nothing about your apps is sent anywhere.</li>
   <li><strong>Network status:</strong> whether the phone is on Wi-Fi, mobile data or a VPN, and the phone’s own address on the Wi-Fi network. The app uses this to reach the TV over Wi-Fi even when mobile data is the phone’s main connection, and to explain why a TV can’t be reached. It does not read the name of your Wi-Fi network.</li>
   <li><strong>Finding TVs:</strong> the app listens on your local network for TVs that announce their remote service (mDNS). If that finds nothing, it checks the other addresses of your own Wi-Fi network (at most 254) for the TV remote port, a few at a time. These checks are bare connection attempts: they carry no data and stay on your Wi-Fi network.</li>
@@ -134,6 +139,7 @@
   <li><strong>Network state and Wi-Fi state:</strong> to check the connection type, as described above.</li>
   <li><strong>Wi-Fi multicast:</strong> to find TVs on your local network.</li>
   <li><strong>Vibration:</strong> for the light feedback when you press buttons. You can turn it off in Settings.</li>
+  <li><strong>Nearby devices</strong> (Bluetooth: <code>BLUETOOTH_CONNECT</code> and <code>BLUETOOTH_SCAN</code>; on Android 9–11 <code>BLUETOOTH</code> and <code>BLUETOOTH_ADMIN</code>): only for the optional Bluetooth mouse, asked when you tap “Connect over Bluetooth”. If you don’t allow it, everything else works as before over Wi-Fi.</li>
 </ul>
 
 <h2>Google Play</h2>
@@ -143,14 +149,15 @@
 <p>If you email me, I receive your email address and your message. I use them only to reply and to fix problems, I do not share them, and I delete them once the conversation is no longer needed.</p>
 
 <h2>Security</h2>
-<p>The connection to your TV is encrypted with TLS. The TV accepts your phone only after you type in the code shown on the TV’s screen. From then on, the app checks the TV’s certificate every time it connects, so it talks only to the TV it was paired with. On the phone, the app’s data sits in its private storage, which Android keeps away from other apps.</p>
+<p>The Wi-Fi connection to your TV is encrypted with TLS. The TV accepts your phone only after you type in the code shown on the TV’s screen. From then on, the app checks the TV’s certificate every time it connects, so it talks only to the TV it was paired with. The Bluetooth mouse connects only to the TV you paired in the app; you confirm that pairing on the TV, and the link is encrypted. On the phone, the app’s data sits in its private storage, which Android keeps away from other apps.</p>
 
 <h2>Keeping and deleting data</h2>
 <p>The app keeps its data on your phone until you delete it:</p>
 <ul>
   <li>Remove a TV from your list of TVs to delete its saved details and its apps list.</li>
   <li>Tap “Clear history” on the Keyboard tab to delete recent texts and links. Turning off “Save history” in Settings stops new ones from being saved.</li>
-  <li>Clear the app’s storage in Android settings, or uninstall the app, to delete everything, including the app’s certificate.</li>
+  <li>To remove the Bluetooth mouse pairing, tap “Disconnect” in the Mouse tab, then remove the TV in your phone’s Bluetooth settings and the phone in the TV’s Remotes &amp; Accessories.</li>
+  <li>Clear the app’s storage in Android settings, or uninstall the app, to delete everything, including the app’s certificate and the Bluetooth log.</li>
 </ul>
 <p>Your TV may keep its own record that it was paired with your phone; that record lives on the TV. I hold no data about you, so there is nothing for me to hand over or delete, but you are welcome to ask.</p>
 
@@ -169,14 +176,14 @@
 <!-- ============================================================== Русский -->
 <article id="ru" lang="ru" aria-labelledby="ru-title">
 <h1 id="ru-title">Политика конфиденциальности приложения «Пульт ТВ: тачпад и клавиатура»</h1>
-<p class="meta">Действует с 6 ноября 2026 г.</p>
+<p class="meta">Действует с 7 декабря 2026 г.</p>
 
 <section class="summary" aria-labelledby="ru-short">
 <h2 id="ru-short">Коротко</h2>
 <ul>
   <li>Приложение не собирает, не продаёт и никому не передаёт персональные данные. Я, разработчик, ничего от него не получаю.</li>
   <li>Нет рекламы, аккаунтов, аналитики, отчётов о сбоях и серверов.</li>
-  <li>Приложение связывается только с тем телевизором, который вы подключили, — напрямую, по зашифрованному соединению.</li>
+  <li>Приложение связывается только с тем телевизором, который вы подключили, — напрямую, по зашифрованному соединению: по Wi-Fi через TLS, а если вы пользуетесь мышью по Bluetooth — по зашифрованному Bluetooth-соединению.</li>
   <li>Всё, что приложение хранит (ваши телевизоры, настройки, недавние тексты), остаётся на телефоне, если только вы сами не перенесёте данные на новый телефон.</li>
 </ul>
 </section>
@@ -190,11 +197,12 @@
 <h3>Что хранится на телефоне</h3>
 <p>Эти данные лежат в закрытом хранилище приложения на телефоне, другие приложения их прочитать не могут:</p>
 <ul>
-  <li><strong>Ваши телевизоры:</strong> название каждого, его сетевой (IP) адрес и порты, а также какой телевизор выбран последним.</li>
+  <li><strong>Ваши телевизоры:</strong> название каждого, его сетевой (IP) адрес и порты, какой телевизор выбран последним и что для каждого телевизора отправляют кнопки каналов (каналы, стрелки или «пред./след.»).</li>
   <li><strong>Что приложение узнаёт о каждом телевизоре:</strong> производителя и модель, версию службы удалённого управления, MAC-адрес и отпечаток сертификата телевизора (чтобы узнать тот же телевизор, если у него сменился адрес, и подключаться только к нему), как его поля ввода принимают текст и умеет ли он открывать приложения напрямую.</li>
   <li><strong>Список приложений для каждого телевизора:</strong> приложения, которые вы открывали на нём или добавили сами, ваши названия для них и закрепления.</li>
   <li><strong>Собственный сертификат и ключ приложения.</strong> Они создаются на телефоне при первом сопряжении; по ним телевизор узнаёт ваш телефон.</li>
-  <li><strong>Настройки:</strong> язык, вибрация, чувствительность тачпада, кнопки громкости, живой ввод, автоматическое открытие клавиатуры, «Не выключать экран» и «Сохранять историю».</li>
+  <li><strong>Настройки:</strong> язык, вибрация, чувствительность тачпада, кнопки громкости, живой ввод, автоматическое открытие клавиатуры, «Не выключать экран», «Сохранять историю», подсветка (включена или нет, цвет, яркость и эффект) и настройки мыши (показывать ли вкладку «Мышь», скорость указателя и направление прокрутки).</li>
+  <li><strong>Мышь по Bluetooth (по желанию):</strong> Bluetooth-имя и адрес телевизора, который вы сопрягли на вкладке «Мышь», и короткий журнал этого Bluetooth-соединения (время и события подключения; другие устройства поблизости попадают в него только без названий и с сокращёнными адресами). Журнал остаётся на телефоне и покидает его, только если вы сами его скопируете, например чтобы прислать мне вместе с описанием проблемы.</li>
   <li><strong>Недавние тексты и ссылки,</strong> которые вы отправляли (до 30), — только пока включено «Сохранять историю» (сначала оно включено). Скопированный текст, который телефон помечает как конфиденциальный, например пароль из менеджера паролей, не сохраняется никогда.</li>
 </ul>
 <p>Приложение отключает облачное резервное копирование Android, поэтому эти данные не попадают в резервную копию вашего аккаунта Google. Но на некоторых телефонах перенос данных со старого телефона на новый (его предлагают при настройке нового телефона) всё же может скопировать их на новый телефон. Ко мне они при этом не попадают.</p>
@@ -203,12 +211,13 @@
 <p>Пока вы пользуетесь приложением, оно отправляет на подключённый телевизор:</p>
 <ul>
   <li>нажатия кнопок и жесты на тачпаде;</li>
-  <li>текст, который вы набираете или вставляете на вкладке «Клавиатура» (при живом вводе — по мере набора), а также ссылки и текст, отправленные через «Отправить на ТВ»;</li>
+  <li>при работе мыши по Bluetooth — движения указателя, клики, прокрутку и кнопки вкладки «Мышь», по Bluetooth;</li>
+  <li>текст, который вы набираете или вставляете на вкладке «Клавиатура» (при живом вводе — по мере набора), текст, продиктованный голосовым поиском, а также ссылки и текст, отправленные через «Отправить на ТВ» из меню «Поделиться» или из меню выделенного текста;</li>
   <li>команды открыть приложение на телевизоре;</li>
   <li>производителя и модель телефона (например, «Google Pixel 8») — телевизор может показать их как название пульта, — и сертификат приложения.</li>
 </ul>
 <p>В ответ телевизор сообщает свою модель, включён ли он, громкость, какое приложение открыто (на некоторых моделях) и что написано в поле, куда вы печатаете, — чтобы приложение могло всё это показать. Эти сведения используются только на телефоне.</p>
-<p>Обмен шифруется (TLS) и идёт напрямую на выбранный вами телевизор: найденный приложением в локальной сети или добавленный вами по адресу — обычно это адрес в вашей домашней сети. Кроме этого телевизора и поиска телевизоров (о нём ниже), приложение ни к каким устройствам и серверам не подключается.</p>
+<p>По Wi-Fi обмен шифруется (TLS) и идёт напрямую на выбранный вами телевизор: найденный приложением в локальной сети или добавленный вами по адресу — обычно это адрес в вашей домашней сети. Мышь по Bluetooth отправляет данные только телевизору, сопряжённому на вкладке «Мышь», по Bluetooth-соединению, зашифрованному этим сопряжением; телевизор видит Bluetooth-имя и адрес телефона, как у любого Bluetooth-устройства. Кроме этого телевизора и поиска телевизоров (о нём ниже), приложение ни к каким устройствам и серверам не подключается.</p>
 
 <h3>Что происходит на телевизоре</h3>
 <p>Телевизор — ваше устройство со своими программами. Когда вы открываете на нём ссылку или приложение, телевизор и его приложения (например, YouTube или браузер) выходят в интернет и обрабатывают данные по своим политикам конфиденциальности. Повлиять на это приложение не может.</p>
@@ -216,6 +225,9 @@
 <h3>К чему ещё обращается приложение</h3>
 <ul>
   <li><strong>Буфер обмена</strong> — только когда вы нажимаете «Вставить».</li>
+  <li><strong>Голосовой ввод</strong> — когда вы нажимаете кнопку микрофона, приложение открывает распознавание речи на телефоне (например, от Google). Оно слушает вас и превращает речь в текст по своей политике конфиденциальности. Это приложение к микрофону не обращается и получает только распознанный текст, а дальше обращается с ним как с набранным: он уходит только на ваш телевизор.</li>
+  <li><strong>Bluetooth-устройства поблизости</strong> — только после того, как вы нажмёте «Подключить по Bluetooth» на вкладке «Мышь» и разрешите доступ к устройствам поблизости, приложение ищет Bluetooth-устройства рядом, чтобы вы выбрали свой телевизор. Найденные названия и адреса только показываются на экране для выбора; сохраняется лишь выбранный телевизор. Приложение помечает этот поиск как не используемый для определения местоположения и никогда не вычисляет по нему, где вы находитесь. На Android 9–11 поиск выполняет системное окно выбора устройства Android; для него должна быть включена геолокация телефона, но приложение местоположение не получает. Пока мышь работает, Android отключает Bluetooth-клавиатуры и геймпады, подключённые к телефону; они снова работают, когда вы отключите мышь или выйдете из приложения.</li>
+  <li><strong>Выделенный текст</strong> — когда вы выделяете текст в другом приложении и выбираете «Отправить на ТВ», то приложение передаёт выделенный текст «Пульту ТВ». Он используется только так, как описано выше для «Отправить на ТВ».</li>
   <li><strong>Приложения на телефоне — для иконок</strong> — чтобы показать в панели приложений знакомые иконки, приложение проверяет, есть ли на телефоне мобильная версия ТВ-приложения из встроенного списка (например, YouTube или Netflix), и если есть — показывает её иконку. Приложение ищет только приложения из этого списка (а начиная с Android 11 сам Android скрывает от него все остальные). Проверка не выходит за пределы телефона: сведения о ваших приложениях никуда не отправляются.</li>
   <li><strong>Состояние сети</strong> — подключён ли телефон к Wi-Fi, мобильному интернету или VPN, и адрес телефона в сети Wi-Fi. По ним приложение связывается с телевизором через Wi-Fi, даже когда основным подключением телефона стал мобильный интернет, и объясняет, почему телевизор недоступен. Название вашей сети Wi-Fi приложение не читает.</li>
   <li><strong>Поиск телевизоров</strong> — приложение слушает локальную сеть, в которой телевизоры сообщают о своей службе удалённого управления (mDNS). Если так ничего не нашлось, оно по нескольку за раз проверяет остальные адреса вашей сети Wi-Fi (не больше 254) — открыт ли на них порт пульта. Это лишь попытки соединения: данных в них нет, и за пределы вашей сети Wi-Fi они не выходят.</li>
@@ -235,6 +247,7 @@
   <li><strong>Состояние сети и Wi-Fi</strong> — чтобы определить тип подключения (см. выше).</li>
   <li><strong>Многоадресные пакеты Wi-Fi (multicast)</strong> — чтобы находить телевизоры в локальной сети.</li>
   <li><strong>Вибрация</strong> — для лёгкого отклика при нажатии кнопок. Её можно отключить в настройках.</li>
+  <li><strong>Устройства поблизости</strong> (Bluetooth: <code>BLUETOOTH_CONNECT</code> и <code>BLUETOOTH_SCAN</code>; на Android 9–11 — <code>BLUETOOTH</code> и <code>BLUETOOTH_ADMIN</code>) — только для мыши по Bluetooth, которой можно не пользоваться; запрашивается, когда вы нажимаете «Подключить по Bluetooth». Если не разрешить, всё остальное работает по Wi-Fi как раньше.</li>
 </ul>
 
 <h2>Google Play</h2>
@@ -244,14 +257,15 @@
 <p>Я получу ваш адрес электронной почты и текст письма. Они нужны только для ответа и исправления ошибок; я никому их не передаю и удаляю, когда переписка больше не нужна.</p>
 
 <h2>Безопасность</h2>
-<p>Соединение с телевизором шифруется (TLS). Телевизор принимает телефон только после того, как вы введёте код с его экрана. Дальше приложение при каждом подключении проверяет сертификат телевизора и поэтому общается только с тем телевизором, с которым было сопряжено. На телефоне данные приложения лежат в его закрытом хранилище, которое Android защищает от других приложений.</p>
+<p>Соединение с телевизором по Wi-Fi шифруется (TLS). Телевизор принимает телефон только после того, как вы введёте код с его экрана. Дальше приложение при каждом подключении проверяет сертификат телевизора и поэтому общается только с тем телевизором, с которым было сопряжено. Мышь по Bluetooth подключается только к телевизору, сопряжённому в приложении; это сопряжение вы подтверждаете на телевизоре, и соединение шифруется. На телефоне данные приложения лежат в его закрытом хранилище, которое Android защищает от других приложений.</p>
 
 <h2>Хранение и удаление</h2>
 <p>Приложение хранит данные на телефоне, пока вы их не удалите:</p>
 <ul>
   <li>Удалите телевизор из списка «Мои телевизоры» — исчезнут его сведения и список приложений.</li>
   <li>Нажмите «Очистить историю» на вкладке «Клавиатура», чтобы удалить недавние тексты и ссылки. Если отключить «Сохранять историю» в настройках, новые записи перестанут сохраняться.</li>
-  <li>Очистите данные приложения в настройках Android или удалите приложение — исчезнет всё, включая сертификат приложения.</li>
+  <li>Чтобы убрать сопряжение мыши по Bluetooth, нажмите «Отключить» на вкладке «Мышь», затем удалите телевизор в настройках Bluetooth телефона, а телефон — в разделе «Пульты и аксессуары» телевизора.</li>
+  <li>Очистите данные приложения в настройках Android или удалите приложение — исчезнет всё, включая сертификат приложения и журнал Bluetooth.</li>
 </ul>
 <p>Телевизор может хранить у себя собственную запись о сопряжении с телефоном — она находится на телевизоре. У меня нет данных о вас, поэтому выдавать или удалять мне нечего, но написать с вопросом можно всегда.</p>
 
